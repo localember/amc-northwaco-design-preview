@@ -82,7 +82,30 @@
   <div class="bhead"><div class="eyebrow e-green">Visit our office</div><h2>Find us in <span class="accent">North Waco</span></h2><p>Our North Waco clinic at 1139 N Loop 340 is conveniently located just minutes from Walmart, H-E-B, Starbucks, and the Bellmead City Center retail area. Positioned directly off Loop 340 and only a few minutes from I-35, we offer easy access for patients from Bellmead, Lacy Lakeview, Elm Mott, and the Northcrest neighborhoods. We are close to major restaurants such as Chick-fil-A, Whataburger, and Panda Express, KFC, Burger King, and Cracker Barrel as well as medical facilities including Ascension Providence and the Waco VA Clinic. This makes our North Waco location ideal for commuters, families, and local residents seeking fast and convenient chiropractic and wellness care.</p></div>
   <div class="grid">
     <div class="map-embed"><iframe title="Map of Anthony Medical &amp; Chiropractic Center, 1139 N Loop 340, Waco, TX 76705" src="https://www.google.com/maps?q=Anthony+Medical+%26+Chiropractic+Center,+1139+N+Loop+340,+Waco,+TX+76705&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:00am to 6:00pm</td></tr><tr><td>Tuesday</td><td>8:00am to 6:00pm</td></tr><tr><td>Wednesday</td><td>8:00am to 6:00pm</td></tr><tr><td>Thursday</td><td>8:00am to 6:00pm</td></tr><tr><td>Friday</td><td>8:00am to 6:00pm</td></tr><tr><td>Saturday</td><td>Closed</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+    <div class="vcard hrs"><h3>Office hours</h3><table class="hours"><tr><td>Monday</td><td>8:00am to 6:00pm</td></tr><tr><td>Tuesday</td><td>8:00am to 6:00pm</td></tr><tr><td>Wednesday</td><td>8:00am to 6:00pm</td></tr><tr><td>Thursday</td><td>8:00am to 6:00pm</td></tr><tr><td>Friday</td><td>8:00am to 6:00pm</td></tr><tr><td>Saturday</td><td>Closed</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+<style>
+.amc-book[hidden]{display:none !important}
+.amc-book:not([hidden]){display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.amc-book .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+</style>
+<div class="amc-book" data-golive="2026-12-22T06:00:00Z" hidden>
+  <a class="btn btn-primary" data-href="https://clinic.patienthealthcenters.org/book?clinic=ANTHNW26CMTX" rel="noopener" target="_blank">New Patient? Book Online</a>
+  <a class="btn btn-dark" data-href="https://clinic.patienthealthcenters.org/schedule?code=ANTHNW26CMTX" rel="noopener" target="_blank">Existing Patient? Schedule Online</a>
+</div>
+<script>
+(function () {
+  var block = document.querySelector(".amc-book");
+  if (!block) return;
+  var when = Date.parse(block.getAttribute("data-golive") || "");
+  if (!(when > 0) || Date.now() < when) return;
+  var links = block.querySelectorAll("a[data-href]");
+  for (var i = 0; i < links.length; i++) {
+    links[i].setAttribute("href", links[i].getAttribute("data-href"));
+  }
+  block.removeAttribute("hidden");
+})();
+</script>
+</div>
   </div>
   <div class="center"><a class="btn btn-primary" href="special/">See New Patient Specials</a></div>
 </div></section>
