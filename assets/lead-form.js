@@ -106,9 +106,7 @@
       if (!lab) {
         lab = document.createElement("label");
         lab.textContent = "Preferred location";
-        var btn = form.querySelector("button");
-        if (btn) form.insertBefore(lab, btn);
-        else form.appendChild(lab);
+        insertAtSubmit(form, lab);
       }
       if (lab.nextSibling) lab.parentNode.insertBefore(sel, lab.nextSibling);
       else lab.parentNode.appendChild(sel);
@@ -175,6 +173,12 @@
     return lab;
   }
 
+  function insertAtSubmit(form, node) {
+    var btn = form.querySelector('button[type="submit"]') || form.querySelector("button");
+    if (btn && btn.parentNode) btn.parentNode.insertBefore(node, btn);
+    else form.appendChild(node);
+  }
+
   function ensureConsent(form) {
     var info = form.querySelector('input[type="checkbox"][name="sms_consent_informational"]');
     var promo = form.querySelector('input[type="checkbox"][name="sms_consent_promotional"]');
@@ -183,9 +187,7 @@
       if (!holder) {
         holder = document.createElement("div");
         holder.className = "consent-box";
-        var btn = form.querySelector("button");
-        if (btn) form.insertBefore(holder, btn);
-        else form.appendChild(holder);
+        insertAtSubmit(form, holder);
       }
       if (!info) holder.appendChild(consentBox("sms_consent_informational", INFO_LEAD));
       if (!promo) holder.appendChild(consentBox("sms_consent_promotional", PROMO_LEAD));
